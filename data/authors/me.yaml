@@ -2,115 +2,126 @@ schema: hugoblox/author/v1
 slug: me
 is_owner: true
 name:
-  display: Dr. Alex Johnson
-  given: Alex
-  family: Johnson
-  alternate: ''  # Example: 王伟
-  pronunciation: ''  # Example: Wáng Wěi
+  display: Rui Jin
+  given: Rui
+  family: Jin
+  alternate:   # Example: 金睿
+  pronunciation:   # Example: Jīn Ruì
   pronouns: he/him
 postnominals:
-  - PhD
-  - MIEEE
+  # - PhD
 status:
-  icon: "☕️"
-role: Senior AI Research Scientist
+  icon:
+role: Ph.D. Candidate (Defense Completed)
 bio: |
-  Alex Johnson is a Senior AI Research Scientist at Meta AI. His research
-  has been published in top conferences like NeurIPS and ICML, with over
-  10,000 citations. Alex is passionate about pushing the boundaries of AI
-  while ensuring ethical development.
+  Rui Jin is a Ph.D. Candidate in the School of Economics at Huazhong University of Science and Technology, supervised by Prof. Daiyan Peng. He successfully defended his dissertation in November, 2026 and will be officially awarded his Ph.D. shortly. His research interests include labor, education and development economics. His Chinese name is 金睿 (meaning "wisedom"), and he would like to be called "Raymond" for ease of pronunciation.
 
 affiliations:
-  - name: Meta AI
-    url: https://ai.meta.com/
+  - name: Huazhong University of Science and Technology
+    url: https://www.hust.edu.cn/
 
 links:
   - icon: at-symbol
-    url: mailto:alex.johnson@example.com
+    url: mailto:jinrui_ray@hust.edu.cn
     label: E-mail Me
-  - icon: brands/x
-    url: https://x.com/example
+#  - icon: brands/x
+#    url: https://x.com/example
   - icon: brands/github
-    url: https://github.com/example
-  - icon: brands/linkedin
-    url: https://www.linkedin.com/in/example/
-  - icon: academicons/google-scholar
-    url: https://scholar.google.com/citations?user=example
+    url: https://github.com/raymondkj
+#  - icon: brands/linkedin
+#    url: https://www.linkedin.com/in/example/
+#  - icon: academicons/google-scholar
+#    url: https://scholar.google.com/citations?user=example
   - icon: academicons/orcid
-    url: https://orcid.org/0000-0002-1825-0097
+    url: https://orcid.org/0000-0002-5101-0925
 
 interests:
-  - Large Language Models
-  - Computer Vision
-  - Reinforcement Learning
-  - AI Ethics
+  - Educational Mismatch
+  - Human Capital
+  - Labor Market Outcomes
 
 education:
-  - degree: PhD Computer Science
-    institution: Stanford University
-    start: 2015-09-01
-    end: 2019-06-30
+  - degree: Ph.D. Candidate in Economics
+    institution: Huazhong University of Science and Technology
+    start: 2017-09-01
+    #end: 2026-12-31
     summary: |
-      Thesis on scaling laws for neural language models. Published 5 papers in NeurIPS and ICML.
-    button:
-      text: Download dissertation
-      url: /resume.pdf
-      icon: hero/arrow-down-tray
-  - degree: MS Computer Science
-    institution: Carnegie Mellon University
-    start: 2013-09-01
-    end: 2015-05-31
-  - degree: BS Computer Science
-    institution: MIT
-    start: 2009-09-01
-    end: 2013-05-31
+      Thesis on the intergenerational spillover effects of parental overeducation. Published 2 related papers in SSCI journals.
 
-experience:
-  - role: Senior AI Research Scientist
-    org: Meta AI
-    start: 2020-01-01
+      Initially admitted to the master’s program in economics and was selected to transition to the doctoral program in 2019 after competitive written exams and interviews.
+
+      - Master’s program: Specialized in development economics, with a research focus on population aging, economic inequality, happiness and labor market dynamics.
+      - Doctoral program: Specialized in labor, education and development economics, with a research focus on the intersection of human capical and labor market dynamics. 
+#    button:
+#      text: Download dissertation
+#      url: /resume.pdf
+#      icon: hero/arrow-down-tray
+  - degree: Bachelor of Economics
+    institution: Huazhong University of Science and Technology
+    start: 2013-09-01
+    end: 2017-06-30
     summary: |
-      Leading research on multimodal AI systems. Contributed to Llama 2 and other open-source models.
-    button:
-      text: View portfolio
-      url: /
-      icon: hero/arrow-down-tray
-  - role: AI Research Intern
-    org: OpenAI
-    start: 2019-06-01
-    end: 2019-12-31
-    summary: |
-      Worked on GPT-3 scaling. Co-authored paper on prompt engineering.
+      Majored in Economics. 
+      
+      Class Monitor (2014-2015): 
+
+      - Acted as the key communication bridge for a cohort of ~40 students with faculty and department administration, effectively managing course feedback channels and coordinating academic activities.
+      - Mentored the class to achieve top-tier academic standing, culminating in the university-wide "Exemplary Class in Academic Pursuits" award.
+
+#experience:
+#  - role: Senior AI Research Scientist
+#    org: Meta AI
+#    start: 2020-01-01
+#    summary: |
+#      Leading research on multimodal AI systems. Contributed to Llama 2 and other open-source models.
+#    button:
+#      text: View portfolio
+#      url: /
+#      icon: hero/arrow-down-tray
+#  - role: AI Research Intern
+#    org: OpenAI
+#    start: 2019-06-01
+#    end: 2019-12-31
+#    summary: |
+#      Worked on GPT-3 scaling. Co-authored paper on prompt engineering.
 
 skills:
   - name: Technical Skills
     items:
-      - label: Python
+      - label: Stata
         level: 5
-      - label: Machine Learning
-        level: 5
-      - label: Cloud Computing
+      - label: R
+        level: 2
+      - label: Zotero
         level: 4
   - name: Research & Communication
     items:
       - label: Academic Writing
         level: 5
+      - label: Fieldwork Management
+        level: 3
       - label: Conference Presentations
-        level: 4
-      - label: Grant Proposals
-        level: 4
+        level: 2
 
 languages:
-  - name: English
+  - name: Chinese
     level: 5
     label: Native
-  - name: Spanish
-    level: 4
-    label: Fluent
+  - name: English
+    level: 3
+    label: Working Proficiency
 
 awards:
-  - title: Best Paper Award
-    awarder: NeurIPS
-    date: "2022-12-01"
-    summary: Awarded for groundbreaking work on efficient training of large models.
+  - title: Hubei Province Development Research Award, Third Prize
+    url: https://www.hubei.gov.cn/zfwj/ezf/201901/t20190111_1712116.shtml
+    date: '2018-12-31'
+    awarder: Hubei Provincial Government
     icon: hero/trophy
+  - title: Outstanding Undergraduate Thesis Award
+    date: '2018-01-29'
+    awarder: Huazhong University of Science and Technology
+    icon: hero/academic-cap
+  - title: Outstanding Graduating Student
+    date: '2017-05-25'
+    awarder: Huazhong University of Science and Technology
+    icon: hero/academic-cap

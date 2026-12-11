@@ -1,0 +1,12 @@
+/* 让 Education 的 2 张卡片在宽屏下平分整行 */
+@media (min-width: 1280px) {
+  .resume-biography .xl\:grid-cols-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+/* 加宽首页 My Research（markdown 板块）的显示宽度 */
+#myresearch .max-w-prose {
+  max-width: 48rem !important;
+  width: 100%;
+}
